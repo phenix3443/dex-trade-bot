@@ -1,0 +1,16 @@
+{
+  "title": "dex-trade-bot",
+  "description": "Go project based on the golang starter template: dev container, GitHub Actions, commit and code linting.",
+  "navigation": {
+    "Features": "#features",
+    "License": "#license",
+    "Issues": "https://github.com/phenix3443/dex-trade-bot/issues"
+  },
+  "badges": [
+    {
+      "label": "License: Apache-2.0",
+      "url": "https://github.com/phenix3443/dex-trade-bot/blob/main/LICENSE",
+      "image": "https://img.shields.io/github/license/phenix3443/dex-trade-bot"
+    }
+  ]
+}
