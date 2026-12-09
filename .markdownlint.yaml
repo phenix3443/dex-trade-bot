@@ -1,1 +1,7 @@
 default: true
+# README 顶部和支持区由组织模板生成（studio-header / studio-support），其中的 HTML 行超过 80 字符
+MD013: false
+MD033:
+  allowed_elements: [a, div, img]
+# markdownlint 0.37（package-lock 锁定）没有 MD041 的 allow_preamble，标题在模板生成的 div 里
+MD041: false
